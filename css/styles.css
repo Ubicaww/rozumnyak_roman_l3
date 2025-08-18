@@ -86,6 +86,7 @@ body {
 
 .main-title {
     font-size: 37px;
+    text-transform: uppercase;
 }
 
 .main-title+p {
