@@ -1,111 +1,205 @@
-@import url('reset.css');
+@import url("reset.css");
 
 body {
-    font-family: "Poppins", sans-serif;
-    background: #0C151D;
-    color: #FFF;
-    font-size: 22px;
+  font-family: "Poppins", sans-serif;
+  background: #0c151d;
+  color: #fff;
+  font-size: 22px;
 }
 
 .container {
-    width: 1200px;
-    margin: 0 auto;
+  width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
 }
 
-.subtitle {
-    font-size: 37px;
+.container2 {
+  width: 635px;
+  margin: 0 auto;
+  line-height: 1.2;
+}
+
+.theme {
+  margin: 33px auto 65px;
+  background: #171f26;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.intro {
+  text-align: center;
+  margin-left: 45px;
+}
+
+.header-photo,
+.intro {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.header-contacts {
+  text-align: center;
+  margin-top: 12px;
+  font-size: 0;
+}
+
+.header-contacts li {
+  display: inline-block; 
+  margin: 0 13px;
+  font-size: 22px;
+}
+
+.header-contacts li a {
+  width: 36px;
+  height: 36px;
 }
 
 .header {
-    text-align: center;
-    padding: 36px 0 82px;
+  text-align: center;
+  padding: 36px 0 82px;
+  font-size: 0;
 }
 
 .header-photo {
-    background: red;
-    width: 215px;
-    height: 215px;
-    margin: 0 auto;
-    border-radius: 50%;
-    overflow: hidden;
-    border: 6px solid #FFE071;
+  background: red;
+  width: 215px;
+  height: 215px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 6px solid #ffe071;
 }
 
 .header-photo img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .header-title {
-    margin: 30px 0 3px;
-    font-weight: 500;
-    font-size: 40px;
-    color: #F1F2F4;
+  margin: 30px 0 3px;
+  font-weight: 500;
+  font-size: 46px;
+  color: #f1f2f4;
 }
 
-.header-title+p {
-    color: #A3ABB2;
-    margin: 10px 0 0;
+.header-title + p {
+  color: #a3abb2;
+  margin: 10px 0 0;
+  font-size: 22px;
 }
 
 .header-achievements {
-    margin-top: 39px;
-    line-height: 1.6;
+  margin: 48px 0 48px;
+  text-align: center;
+  line-height: 1.6;
 }
 
-.header-achievements li:nth-child(3) {
-    margin-top: 5px;
+.header-achievements li {
+  display: inline-block;
+  margin: 0 45px;
+  text-align: center;
+  width: 148px;
 }
 
-.header-buttons {
-    margin-top: 39px;
+.header-achievements .number {
+  display: block;
+  font-size: 24px;
+  font-weight: 600;
+  color: #a3abb2;
+  margin-bottom: 6px;
 }
 
-.header-buttons a,
-.header-buttons a:visited {
-    color: #FFE482;
-    text-decoration: none;
-}
-
-.header-buttons :first-child {
-    margin-right: 23px;
+.header-achievements .text {
+  display: block;
+  font-size: 22px;
+  color: #a3abb2;
 }
 
 .main {
-    line-height: 1.6;
-    font-weight: 500;
-    text-align: center;
-}
-
-.about {
-    padding: 22px 0 58px;
-    background: #FFE482;
-    color: #3D3D3D;
+  line-height: 1.6;
+  font-weight: 500;
+  text-align: center;
 }
 
 .main-title {
-    font-size: 37px;
-    text-transform: uppercase;
+  font-size: 37px;
+  text-transform: uppercase;
 }
 
-.main-title+p {
-    margin-top: 30px;
+.portfolio .main-title {
+  color: #a3abb2;
 }
 
-.skills {
-    padding: 22px 0 58px;
+.main-title + p {
+  margin-top: 30px;
 }
 
-.portfolio {
-    padding: 22px 0 58px;
-    background: #FFE482;
-    color: #3D3D3D;
+.portfolio-cards {
+  font-size: 0;
+  margin: 0 -15px;
+  padding: 40px 0 60px;
+}
+
+.portfolio-card {
+  width: 33.333%;
+  height: 226px;
+  display: inline-block;
+  font-size: 22px;
+  margin-bottom: 30px;
+  border-radius: 15px;
+  overflow: hidden;
+  padding: 0 15px;
+}
+
+.portfolio-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.header-buttons {
+  margin-top: 39px;
+  font-size: 0;
+}
+
+.header-buttons a {
+  color: #222;
+  text-decoration: none;
+  padding: 29px 20px;
+  background: #ffe071;
+  display: inline-block;
+  font-size: 22px;
+  width: 290px;
+  font-weight: 500;
+  border-radius: 12px;
+}
+
+.header-buttons a:hover {
+  background: #a3abb2;
+  color: #ffe071;
+}
+
+.header-buttons a:focus {
+  outline: 4px solid #fff;
+}
+
+.header-buttons a:last-child {
+  margin-left: 38px;
+}
+
+.about {
+  padding: 40px 0 40px;
+  background: #ffe482;
+  color: #3d3d3d;
 }
 
 .footer {
-    padding: 51px 0;
-    background: #1A2028;
-    color: #A3ABB2;
-    text-align: center;
+  padding: 51px 0;
+  background: #1a2028;
+  color: #a3abb2;
+  text-align: center;
 }
